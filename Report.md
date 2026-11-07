@@ -1,6 +1,4 @@
 # Parcel Web Analyzer: A Geospatial Tool for Home Buying Decisions
-**IGME 382 - Maps, Mapping, and Geospatial Technologies**
-**Final Project Report**
 **Michael Lizzio**
 
 ---
