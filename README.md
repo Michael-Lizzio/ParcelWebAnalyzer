@@ -1,5 +1,3 @@
-# **IGME 382: Final Report**
-
 Michael Lizzio
 
 # **Parcel Web Analyzer: A Geospatial Tool for Home-Buying Decisions**
